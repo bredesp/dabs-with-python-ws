@@ -41,5 +41,12 @@ job = Job(
                 notebook_path="src/notebook.ipynb"
             ),
         ),
+        Task(
+            task_key="pipeline_task",
+            pipeline_task=PipelineTask(
+                pipeline_id="34b34b4d-7e4e-45ec-b52f-271891b37e95"
+            ),
+            depends_on=[TaskDependency(task_key="notebook_task")]
+        )
     ]
 )
